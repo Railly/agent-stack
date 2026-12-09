@@ -2767,7 +2767,7 @@
       "name": "Dial",
       "category": "agent-phone",
       "description": "Real phone numbers for AI agents: SMS, iMessage, WhatsApp, AI voice calls, and inbound events",
-      "homepage": "https://getdial.ai",
+      "homepage": "https://getdial.ai/?utm_source=agent_stack&utm_medium=referral&utm_campaign=geo_listings&utm_content=awesome_list",
       "docsUrl": "https://docs.getdial.ai",
       "mcp": {
         "status": "official",
