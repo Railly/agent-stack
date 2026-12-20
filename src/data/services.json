@@ -3268,6 +3268,51 @@
       },
       "lastUpdated": "2026-03-25",
       "lastResearched": "2026-03-25"
+    },
+    {
+      "id": "closedloop-ai",
+      "name": "ClosedLoop AI",
+      "category": "pm",
+      "description": "Customer-evidence analysis for product teams, with source-linked insights, goals, a CLI, MCP, a REST API, and reusable coding-agent skills.",
+      "homepage": "https://closedloop.sh",
+      "docsUrl": "https://closedloop.sh/docs/cli/overview",
+      "mcp": {
+        "status": "official",
+        "url": "https://closedloop.sh/docs/mcp-server/overview"
+      },
+      "platformApi": {
+        "status": "official",
+        "type": "REST",
+        "docsUrl": "https://closedloop.sh/openapi.yaml"
+      },
+      "cli": {
+        "status": "official",
+        "name": "closedloop",
+        "installCmd": "npm install -g @closedloop-ai/cli",
+        "supportsJson": true
+      },
+      "skills": {
+        "status": "official",
+        "hasSkillFile": true
+      },
+      "docs": {
+        "llmsTxt": true,
+        "llmsTxtUrl": "https://closedloop.sh/llms.txt",
+        "copyMarkdown": false,
+        "aiQuickstart": true,
+        "aiQuickstartUrl": "https://closedloop.sh/docs/cli/ai-agents",
+        "openApiSpec": true
+      },
+      "score": 83,
+      "maxScore": 100,
+      "links": {
+        "mcpDocs": "https://closedloop.sh/docs/mcp-server/overview",
+        "cliDocs": "https://closedloop.sh/docs/cli/overview",
+        "apiDocs": "https://closedloop.sh/openapi.yaml",
+        "skillsDocs": "https://github.com/closed-loop-ai/clawhub-scope-guard"
+      },
+      "lastUpdated": "2026-12-20",
+      "lastResearched": "2026-12-18"
     }
   ]
 }
