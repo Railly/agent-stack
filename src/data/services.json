@@ -3309,7 +3309,7 @@
         "mcpDocs": "https://closedloop.sh/docs/mcp-server/overview",
         "cliDocs": "https://closedloop.sh/docs/cli/overview",
         "apiDocs": "https://closedloop.sh/openapi.yaml",
-        "skillsDocs": "https://github.com/closed-loop-ai/clawhub-scope-guard"
+        "skillsDocs": "https://github.com/closedloop-ai-org/claude-code-skills/tree/main/skills/closedloop-scope-guard"
       },
       "lastUpdated": "2026-12-20",
       "lastResearched": "2026-12-18"
